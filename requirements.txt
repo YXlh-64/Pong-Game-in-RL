@@ -1,0 +1,6 @@
+numpy
+pygame
+stable-baselines3
+optuna
+cloudpickle
+gym==0.26.2
